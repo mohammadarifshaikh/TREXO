@@ -1,0 +1,11 @@
+{
+    "name": "amit/trexo",
+    "autoload": {
+        "psr-4": {
+            "Amit\\Trexo\\": "src/"
+        }
+    },
+    "require": {
+        "phpmailer/phpmailer": "^6.10"
+    }
+}
